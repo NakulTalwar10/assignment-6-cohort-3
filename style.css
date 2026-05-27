@@ -1,0 +1,101 @@
+@import "tailwindcss";
+@config "./tailwind.config.js";
+
+/* Fonts */
+.font-roboto { font-family: "Roboto Mono", monospace; }
+.font-cormorant { font-family: "Cormorant Garamond", serif; }
+
+/* Swiper pagination (third-party override) */
+.best-seller-pagination .swiper-pagination-bullet {
+  width: 0.85rem;
+  height: 0.75rem;
+  margin: 0 0.2rem !important;
+  border: 2px solid #25231f;
+  border-radius: 999px;
+  background: #fffefa;
+  opacity: 1;
+  transition: width 220ms ease, background-color 220ms ease;
+}
+.best-seller-pagination .swiper-pagination-bullet-active {
+  width: 2rem;
+  background: #2a2854;
+}
+.best-seller-prev.swiper-button-disabled,
+.best-seller-next.swiper-button-disabled,
+.reviews-prev.swiper-button-disabled,
+.reviews-next.swiper-button-disabled,
+.journal-prev.swiper-button-disabled,
+.journal-next.swiper-button-disabled {
+  display: none;
+  pointer-events: none;
+}
+
+/* Typewriter animation */
+@keyframes typewriter {
+  0% { width: 0; }
+  80%, 100% { width: 100%; }
+}
+@keyframes blink-caret {
+  0%, 49% { border-right-color: #25231f; }
+  50%, 100% { border-right-color: transparent; }
+}
+.vibe-tag-text {
+  display: inline-block;
+  min-height: 1em;
+  overflow: hidden;
+  white-space: nowrap;
+}
+.vibe-tag-text.animate {
+  border-right: 2px solid #25231f;
+  animation: typewriter 2s steps(var(--chars), end) forwards;
+}
+
+/* 3D parallax (no Tailwind equivalent) */
+.origins-3d-stage { perspective: 1200px; transform-style: preserve-3d; }
+.origins-3d-layer { transform-style: preserve-3d; will-change: transform; }
+
+/* Reviews equal height slides */
+.reviews-swiper .swiper-wrapper {
+  align-items: stretch;
+}
+.reviews-swiper .swiper-slide {
+  height: auto;
+}
+.reviews-pagination.swiper-pagination {
+  position: relative;
+  bottom: auto;
+}
+.reviews-pagination .swiper-pagination-bullet {
+  width: 0.85rem;
+  height: 0.75rem;
+  margin: 0 0.2rem !important;
+  border: 2px solid #25231f;
+  border-radius: 999px;
+  background: #fffefa;
+  opacity: 1;
+  transition: width 220ms ease, background-color 220ms ease;
+}
+.reviews-pagination .swiper-pagination-bullet-active {
+  width: 2rem;
+  background: #2a2854;
+}
+
+/* Journal pagination */
+.journal-pagination.swiper-pagination {
+  position: relative;
+  bottom: auto;
+}
+.journal-pagination .swiper-pagination-bullet {
+  width: 0.85rem;
+  height: 0.75rem;
+  margin: 0 0.2rem !important;
+  border: 2px solid #25231f;
+  border-radius: 999px;
+  background: #fffefa;
+  opacity: 1;
+  transition: width 220ms ease, background-color 220ms ease;
+}
+.journal-pagination .swiper-pagination-bullet-active {
+  width: 2rem;
+  background: #2a2854;
+}
